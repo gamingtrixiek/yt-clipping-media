@@ -27,9 +27,13 @@ if [ "${1:-}" = "--scan" ]; then
     TAG="scan-$VID"
     WORK="$HOME/clips/$TAG"; mkdir -p "$WORK" && cd "$WORK"
     echo "=== $VID: downloading a small low-quality copy (only used to find highlights) ==="
-    [ -s scan.mp4 ] || yt-dlp --js-runtimes node --no-warnings --no-playlist \
+    for TRY in 1 2; do
+      [ -s scan.mp4 ] && break
+      rm -f scan.f* scan.*.part* scan.*.ytdl 2>/dev/null   # stale pieces from an interrupted run
+      yt-dlp --js-runtimes node --no-warnings --no-playlist --no-continue \
         -f "bv*[height<=160]+wa/wa" --merge-output-format mp4 -o scan.mp4 \
         "https://www.youtube.com/watch?v=$VID" < /dev/null
+    done
     ls -la scan.mp4
     echo "Uploading (temporary, auto-deleted)..."
     gh release create "$TAG" scan.mp4 -R "$REPO" --title "$TAG (temporary)" \
