@@ -451,3 +451,6 @@
 {"engine": "qwen", "attempt": 1, "script": "Beat the clock.", "said": "Beat the clock.", "heard": "Date the clock.", "missed": ["beat"], "extra": ["date"], "ok": false, "t": "2026-11-28 11:54:26"}
 {"engine": "qwen", "attempt": 2, "script": "Beat the clock.", "said": "BEAT the clock.", "heard": "Beat the clock.", "missed": [], "extra": [], "ok": true, "t": "2026-11-28 11:54:33"}
 {"engine": "qwen", "attempt": 1, "script": "Comment your best time.", "said": "Comment your best time.", "heard": "comment your best time", "missed": [], "extra": [], "ok": true, "t": "2026-11-28 11:54:47"}
+{"engine": "qwen", "attempt": 1, "script": "Lucia slips into the back room.", "said": "LUCIA slips into the back room.", "heard": "Lucia slips into the back room.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:14:36"}
+{"engine": "qwen", "attempt": 1, "script": "Bag open, grabbing everything.", "said": "Bag open, grabbing everything.", "heard": "bag open, grabbing everything.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:14:54"}
+{"engine": "qwen", "attempt": 1, "script": "Now get out before anyone sees.", "said": "Now get out before anyone sees.", "heard": "Now get out before anyone sees.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:15:13"}
