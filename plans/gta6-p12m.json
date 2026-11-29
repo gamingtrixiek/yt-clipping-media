@@ -1,0 +1,132 @@
+{
+ "name": "gta6-p12m",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "3_SyRf7LcJY",
+   "start": "0:54:00",
+   "end": "0:54:50",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 2,
+   "video_id": "3_SyRf7LcJY",
+   "start": "0:55:10",
+   "end": "0:56:00",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 3,
+   "video_id": "3_SyRf7LcJY",
+   "start": "0:57:10",
+   "end": "0:58:00",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 4,
+   "video_id": "3_SyRf7LcJY",
+   "start": "0:59:00",
+   "end": "0:59:50",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 5,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:12:40",
+   "end": "1:13:30",
+   "topic": "g2 office"
+  },
+  {
+   "id": 6,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:14:50",
+   "end": "1:15:40",
+   "topic": "g2 office"
+  },
+  {
+   "id": 7,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:17:00",
+   "end": "1:17:50",
+   "topic": "g2 office"
+  },
+  {
+   "id": 8,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:19:40",
+   "end": "1:20:30",
+   "topic": "g2 office"
+  },
+  {
+   "id": 9,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:45:40",
+   "end": "1:46:30",
+   "topic": "g3 lombank"
+  },
+  {
+   "id": 10,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:47:50",
+   "end": "1:48:40",
+   "topic": "g3 lombank"
+  },
+  {
+   "id": 11,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:50:00",
+   "end": "1:50:50",
+   "topic": "g3 lombank"
+  },
+  {
+   "id": 12,
+   "video_id": "3_SyRf7LcJY",
+   "start": "1:58:40",
+   "end": "1:59:30",
+   "topic": "g3 lombank"
+  },
+  {
+   "id": 13,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:02:00",
+   "end": "2:02:50",
+   "topic": "g3 lombank"
+  },
+  {
+   "id": 14,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:42:30",
+   "end": "2:43:20",
+   "topic": "g4 skydive"
+  },
+  {
+   "id": 15,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:44:20",
+   "end": "2:45:10",
+   "topic": "g4 skydive"
+  },
+  {
+   "id": 16,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:46:10",
+   "end": "2:47:00",
+   "topic": "g4 skydive"
+  },
+  {
+   "id": 17,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:47:40",
+   "end": "2:48:30",
+   "topic": "g4 skydive"
+  },
+  {
+   "id": 18,
+   "video_id": "3_SyRf7LcJY",
+   "start": "2:49:10",
+   "end": "2:50:00",
+   "topic": "g4 skydive"
+  }
+ ]
+}
