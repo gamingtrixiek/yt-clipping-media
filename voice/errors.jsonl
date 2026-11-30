@@ -457,3 +457,14 @@
 {"engine": "qwen", "attempt": 1, "script": "Jason's on the roof.", "said": "Jason's on the roof.", "heard": "Jason's on the roof!", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:06:53"}
 {"engine": "qwen", "attempt": 1, "script": "The cops are below.", "said": "The COPS are below.", "heard": "The cops are below.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:07:05"}
 {"engine": "qwen", "attempt": 1, "script": "Nowhere left to go.", "said": "Nowhere left to go.", "heard": "Nowhere left to go.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:07:19"}
+{"engine": "qwen", "attempt": 1, "script": "Step one: slip into the back office.", "said": "Step one: slip into the back office.", "heard": "Step one, slip into the back office.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:44:27"}
+{"engine": "qwen", "attempt": 1, "script": "Security spots you, keep moving.", "said": "Security spots you, keep moving.", "heard": "Security spots you. Keep moving.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:44:49"}
+{"engine": "qwen", "attempt": 1, "script": "Open the safe.", "said": "Open the safe.", "heard": "Open the safe.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:45:00"}
+{"engine": "qwen", "attempt": 1, "script": "Hide from the guards.", "said": "Hide from the guards.", "heard": "hide from the guards.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:45:16"}
+{"engine": "qwen", "attempt": 1, "script": "Take out the guard.", "said": "Take out the guard.", "heard": "Take out the guard.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:45:28"}
+{"engine": "qwen", "attempt": 1, "script": "Fight past security.", "said": "Fight past security.", "heard": "Sight Pass Security.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:45:43"}
+{"engine": "qwen", "attempt": 1, "script": "Into the showroom.", "said": "Into the showroom.", "heard": "into the showroom.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:45:55"}
+{"engine": "qwen", "attempt": 1, "script": "Smash the display cases.", "said": "Smash the display cases.", "heard": "Smash the display cases.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:46:14"}
+{"engine": "qwen", "attempt": 1, "script": "Bag the jewelry.", "said": "Bag the jewelry.", "heard": "Bag the jewelry!", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:46:28"}
+{"engine": "qwen", "attempt": 1, "script": "Walk out to the getaway.", "said": "Walk out to the getaway.", "heard": "Walk out to the getaway.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:46:44"}
+{"engine": "qwen", "attempt": 1, "script": "Comment how much you got.", "said": "Comment how much you got.", "heard": "Comment how much you got", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:46:59"}
