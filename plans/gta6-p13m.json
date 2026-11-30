@@ -1,0 +1,181 @@
+{
+ "name": "gta6-p13m",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:30:20",
+   "end": "0:31:10",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 2,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:32:00",
+   "end": "0:32:50",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 3,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:33:40",
+   "end": "0:34:30",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 4,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:36:00",
+   "end": "0:36:50",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 5,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:38:20",
+   "end": "0:39:10",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 6,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:40:00",
+   "end": "0:40:50",
+   "topic": "g1 warehouse"
+  },
+  {
+   "id": 7,
+   "video_id": "-L4UUHGUxxw",
+   "start": "0:58:40",
+   "end": "0:59:30",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 8,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:01:00",
+   "end": "1:01:50",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 9,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:03:20",
+   "end": "1:04:10",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 10,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:05:10",
+   "end": "1:06:00",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 11,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:07:00",
+   "end": "1:07:50",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 12,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:09:00",
+   "end": "1:09:50",
+   "topic": "g2 apartment"
+  },
+  {
+   "id": 13,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:38:20",
+   "end": "1:39:10",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 14,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:42:15",
+   "end": "1:43:05",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 15,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:43:40",
+   "end": "1:44:30",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 16,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:44:50",
+   "end": "1:45:40",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 17,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:46:00",
+   "end": "1:46:50",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 18,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:47:30",
+   "end": "1:48:20",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 19,
+   "video_id": "-L4UUHGUxxw",
+   "start": "1:48:40",
+   "end": "1:49:30",
+   "topic": "g3 boat"
+  },
+  {
+   "id": 20,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:03:00",
+   "end": "3:03:50",
+   "topic": "g4 nightstore"
+  },
+  {
+   "id": 21,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:05:30",
+   "end": "3:06:20",
+   "topic": "g4 nightstore"
+  },
+  {
+   "id": 22,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:07:00",
+   "end": "3:07:50",
+   "topic": "g4 nightstore"
+  },
+  {
+   "id": 23,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:13:00",
+   "end": "3:13:50",
+   "topic": "g4 nightstore"
+  },
+  {
+   "id": 24,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:15:20",
+   "end": "3:16:10",
+   "topic": "g4 nightstore"
+  },
+  {
+   "id": 25,
+   "video_id": "-L4UUHGUxxw",
+   "start": "3:18:20",
+   "end": "3:19:10",
+   "topic": "g4 nightstore"
+  }
+ ]
+}
