@@ -1,0 +1,97 @@
+{
+ "name": "gta6-p14r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:04:52",
+   "end": "0:05:42",
+   "topic": "P14 cand 3"
+  },
+  {
+   "id": 2,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:09:09",
+   "end": "0:09:59",
+   "topic": "P14 cand 6"
+  },
+  {
+   "id": 3,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:10:15",
+   "end": "0:11:05",
+   "topic": "P14 cand 7"
+  },
+  {
+   "id": 4,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:23:02",
+   "end": "0:23:52",
+   "topic": "P14 cand 17"
+  },
+  {
+   "id": 5,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:28:25",
+   "end": "0:29:15",
+   "topic": "P14 cand 20"
+  },
+  {
+   "id": 6,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:29:42",
+   "end": "0:30:32",
+   "topic": "P14 cand 21"
+  },
+  {
+   "id": 7,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:37:33",
+   "end": "0:38:23",
+   "topic": "P14 cand 27"
+  },
+  {
+   "id": 8,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:57:02",
+   "end": "0:57:52",
+   "topic": "P14 cand 42"
+  },
+  {
+   "id": 9,
+   "video_id": "yzZ5amCNteY",
+   "start": "0:59:13",
+   "end": "1:00:03",
+   "topic": "P14 cand 43"
+  },
+  {
+   "id": 10,
+   "video_id": "yzZ5amCNteY",
+   "start": "1:24:06",
+   "end": "1:24:56",
+   "topic": "P14 cand 62"
+  },
+  {
+   "id": 11,
+   "video_id": "yzZ5amCNteY",
+   "start": "1:25:28",
+   "end": "1:26:18",
+   "topic": "P14 cand 63"
+  },
+  {
+   "id": 12,
+   "video_id": "yzZ5amCNteY",
+   "start": "1:37:52",
+   "end": "1:38:42",
+   "topic": "P14 cand 74"
+  },
+  {
+   "id": 13,
+   "video_id": "yzZ5amCNteY",
+   "start": "1:46:15",
+   "end": "1:47:05",
+   "topic": "P14 cand 81"
+  }
+ ]
+}
