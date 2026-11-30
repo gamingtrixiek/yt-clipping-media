@@ -454,3 +454,6 @@
 {"engine": "qwen", "attempt": 1, "script": "Lucia slips into the back room.", "said": "LUCIA slips into the back room.", "heard": "Lucia slips into the back room.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:14:36"}
 {"engine": "qwen", "attempt": 1, "script": "Bag open, grabbing everything.", "said": "Bag open, grabbing everything.", "heard": "bag open, grabbing everything.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:14:54"}
 {"engine": "qwen", "attempt": 1, "script": "Now get out before anyone sees.", "said": "Now get out before anyone sees.", "heard": "Now get out before anyone sees.", "missed": [], "extra": [], "ok": true, "t": "2026-11-29 16:15:13"}
+{"engine": "qwen", "attempt": 1, "script": "Jason's on the roof.", "said": "Jason's on the roof.", "heard": "Jason's on the roof!", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:06:53"}
+{"engine": "qwen", "attempt": 1, "script": "The cops are below.", "said": "The COPS are below.", "heard": "The cops are below.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:07:05"}
+{"engine": "qwen", "attempt": 1, "script": "Nowhere left to go.", "said": "Nowhere left to go.", "heard": "Nowhere left to go.", "missed": [], "extra": [], "ok": true, "t": "2026-11-30 05:07:19"}
