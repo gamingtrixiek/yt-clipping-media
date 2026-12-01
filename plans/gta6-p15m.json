@@ -1,0 +1,174 @@
+{
+ "name": "gta6-p15m",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "ob0xOMike1w",
+   "start": "0:20:30",
+   "end": "0:21:20",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 2,
+   "video_id": "ob0xOMike1w",
+   "start": "0:23:30",
+   "end": "0:24:20",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 3,
+   "video_id": "ob0xOMike1w",
+   "start": "0:26:30",
+   "end": "0:27:20",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 4,
+   "video_id": "ob0xOMike1w",
+   "start": "0:29:30",
+   "end": "0:30:20",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 5,
+   "video_id": "ob0xOMike1w",
+   "start": "0:33:00",
+   "end": "0:33:50",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 6,
+   "video_id": "ob0xOMike1w",
+   "start": "0:36:30",
+   "end": "0:37:20",
+   "topic": "g1 rooftop"
+  },
+  {
+   "id": 7,
+   "video_id": "ob0xOMike1w",
+   "start": "1:04:00",
+   "end": "1:04:50",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 8,
+   "video_id": "ob0xOMike1w",
+   "start": "1:06:30",
+   "end": "1:07:20",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 9,
+   "video_id": "ob0xOMike1w",
+   "start": "1:09:30",
+   "end": "1:10:20",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 10,
+   "video_id": "ob0xOMike1w",
+   "start": "1:12:30",
+   "end": "1:13:20",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 11,
+   "video_id": "ob0xOMike1w",
+   "start": "1:15:30",
+   "end": "1:16:20",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 12,
+   "video_id": "ob0xOMike1w",
+   "start": "1:19:00",
+   "end": "1:19:50",
+   "topic": "g2 trailer"
+  },
+  {
+   "id": 13,
+   "video_id": "ob0xOMike1w",
+   "start": "2:32:00",
+   "end": "2:32:50",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 14,
+   "video_id": "ob0xOMike1w",
+   "start": "2:34:30",
+   "end": "2:35:20",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 15,
+   "video_id": "ob0xOMike1w",
+   "start": "2:37:00",
+   "end": "2:37:50",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 16,
+   "video_id": "ob0xOMike1w",
+   "start": "2:39:30",
+   "end": "2:40:20",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 17,
+   "video_id": "ob0xOMike1w",
+   "start": "2:42:00",
+   "end": "2:42:50",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 18,
+   "video_id": "ob0xOMike1w",
+   "start": "2:46:00",
+   "end": "2:46:50",
+   "topic": "g3 docks"
+  },
+  {
+   "id": 19,
+   "video_id": "ob0xOMike1w",
+   "start": "3:33:30",
+   "end": "3:34:20",
+   "topic": "g4 vault"
+  },
+  {
+   "id": 20,
+   "video_id": "ob0xOMike1w",
+   "start": "3:36:00",
+   "end": "3:36:50",
+   "topic": "g4 vault"
+  },
+  {
+   "id": 21,
+   "video_id": "ob0xOMike1w",
+   "start": "3:39:00",
+   "end": "3:39:50",
+   "topic": "g4 vault"
+  },
+  {
+   "id": 22,
+   "video_id": "ob0xOMike1w",
+   "start": "3:41:30",
+   "end": "3:42:20",
+   "topic": "g4 vault"
+  },
+  {
+   "id": 23,
+   "video_id": "ob0xOMike1w",
+   "start": "3:44:30",
+   "end": "3:45:20",
+   "topic": "g4 vault"
+  },
+  {
+   "id": 24,
+   "video_id": "ob0xOMike1w",
+   "start": "3:47:30",
+   "end": "3:48:20",
+   "topic": "g4 vault"
+  }
+ ]
+}
