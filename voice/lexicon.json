@@ -137,6 +137,15 @@
    }
   }
  },
+ "solve": {
+  "best": "SOLVE",
+  "variants": {
+   "SOLVE": {
+    "fail": 0,
+    "ok": 1
+   }
+  }
+ },
  "stop": {
   "best": "STOP",
   "variants": {
