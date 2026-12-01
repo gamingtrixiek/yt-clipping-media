@@ -487,3 +487,7 @@
 {"engine": "qwen", "attempt": 1, "script": "Past the smoke shop.", "said": "Past the smoke shop.", "heard": "Ask the Smoke Shop.", "missed": ["past"], "extra": ["ask"], "ok": false, "t": "2026-12-01 08:36:25"}
 {"engine": "qwen", "attempt": 2, "script": "Past the smoke shop.", "said": "PAST the smoke shop.", "heard": "past the smoke shop.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 08:36:37"}
 {"engine": "qwen", "attempt": 1, "script": "Green Rolls on the block.", "said": "Green Rolls on the block.", "heard": "green rolls on the block", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 08:36:53"}
+{"engine": "qwen", "attempt": 1, "script": "This is how you get paid in GTA 6.", "said": "This is how you get paid in GTA 6.", "heard": "This is how you get paid in GTA VI.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:40:51"}
+{"engine": "qwen", "attempt": 1, "script": "Straight to your phone.", "said": "Straight to your phone.", "heard": "Straight to your phone.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:40:59"}
+{"engine": "qwen", "attempt": 1, "script": "Check the balance.", "said": "Check the balance.", "heard": "Check the balance!", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:41:08"}
+{"engine": "qwen", "attempt": 1, "script": "Comment the amount.", "said": "Comment the amount.", "heard": "Comment the amount.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:41:17"}
