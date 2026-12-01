@@ -480,3 +480,6 @@
 {"engine": "qwen", "attempt": 1, "script": "Then... THIS shows up.", "said": "Then... THIS shows up.", "heard": "Then, this shows up.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 04:47:50"}
 {"engine": "qwen", "attempt": 1, "script": "Wake up outside.", "said": "Wake up outside.", "heard": "Wake up outside!", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 04:48:30"}
 {"engine": "qwen", "attempt": 1, "script": "Comment real or dream.", "said": "Comment real or dream.", "heard": "Come in real or dream", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 04:48:43"}
+{"engine": "qwen", "attempt": 1, "script": "Lucia finds a control room.", "said": "LUCIA finds a control room.", "heard": "Lucia finds a control room.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:29"}
+{"engine": "qwen", "attempt": 1, "script": "Every switch matters.", "said": "Every switch matters.", "heard": "Every switch matters.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:41"}
+{"engine": "qwen", "attempt": 1, "script": "Lights out.", "said": "Lights out.", "heard": "Lights out!", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:48"}
