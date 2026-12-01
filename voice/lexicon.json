@@ -128,6 +128,15 @@
    }
   }
  },
+ "past": {
+  "best": "PAST",
+  "variants": {
+   "PAST": {
+    "fail": 0,
+    "ok": 1
+   }
+  }
+ },
  "putt": {
   "best": "PUTT",
   "variants": {

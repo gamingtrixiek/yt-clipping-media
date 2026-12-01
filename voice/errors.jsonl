@@ -483,3 +483,7 @@
 {"engine": "qwen", "attempt": 1, "script": "Lucia finds a control room.", "said": "LUCIA finds a control room.", "heard": "Lucia finds a control room.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:29"}
 {"engine": "qwen", "attempt": 1, "script": "Every switch matters.", "said": "Every switch matters.", "heard": "Every switch matters.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:41"}
 {"engine": "qwen", "attempt": 1, "script": "Lights out.", "said": "Lights out.", "heard": "Lights out!", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 06:20:48"}
+{"engine": "qwen", "attempt": 1, "script": "Jason cruises downtown.", "said": "Jason cruises downtown.", "heard": "Jason Cruz is downtown", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 08:36:08"}
+{"engine": "qwen", "attempt": 1, "script": "Past the smoke shop.", "said": "Past the smoke shop.", "heard": "Ask the Smoke Shop.", "missed": ["past"], "extra": ["ask"], "ok": false, "t": "2026-12-01 08:36:25"}
+{"engine": "qwen", "attempt": 2, "script": "Past the smoke shop.", "said": "PAST the smoke shop.", "heard": "past the smoke shop.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 08:36:37"}
+{"engine": "qwen", "attempt": 1, "script": "Green Rolls on the block.", "said": "Green Rolls on the block.", "heard": "green rolls on the block", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 08:36:53"}
