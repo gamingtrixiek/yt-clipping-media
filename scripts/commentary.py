@@ -184,10 +184,13 @@ def run(plan, out):
                     print(f"Clip {cid}: last line would overlap the question; moved earlier", flush=True)
                 nxt = work / "vq.mp4"
                 ms.add_voice(cur, wav, qt, nxt)
+            elif not q.get("text"):         # no end card: loop-friendly ending, captions run to the end
+                length, how, qt, nxt = 0.0, "none", dur + 0.3, cur
             else:                           # question on screen only, no voice
                 length, how, qt, nxt = 3.5, "none", max(0.5, dur - 3.8), cur
             ass = work / "q.ass"
-            question_ass(q["text"], max(0.0, qt - 0.3), dur, ass)
+            if q.get("text"):
+                question_ass(q["text"], max(0.0, qt - 0.3), dur, ass)
             # word-by-word captions: our narration, plus (optionally) what the characters say
             busy = [(u["t"], u["t"] + u["len"]) for u in used] + [(qt - 0.3, dur)]
             cap_words = narration_words(used)
@@ -201,7 +204,7 @@ def run(plan, out):
                             encoding="utf-8")
             final = out / f"short_{cid:02d}.mp4"
             ms.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(nxt), "-vf",
-                    f"subtitles='{caps}':fontsdir='{ms.FONTS_DIR}',subtitles='{ass}':fontsdir='{ms.FONTS_DIR}',"
+                    f"subtitles='{caps}':fontsdir='{ms.FONTS_DIR}'," + (f"subtitles='{ass}':fontsdir='{ms.FONTS_DIR}'," if q.get("text") else "") +
                     f"scale={ms.OUT_W}:{ms.OUT_H}:flags=lanczos,format=yuv420p", "-c:v", "libx264",
                     "-preset", "medium", "-crf", "15", "-maxrate", "45M", "-bufsize", "90M", "-c:a", "copy", "-movflags", "+faststart", str(final)])
             ms.frames(final, out, f"short_{cid:02d}", dur, n=3)
