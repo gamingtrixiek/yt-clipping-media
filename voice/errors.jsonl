@@ -491,3 +491,4 @@
 {"engine": "qwen", "attempt": 1, "script": "Straight to your phone.", "said": "Straight to your phone.", "heard": "Straight to your phone.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:40:59"}
 {"engine": "qwen", "attempt": 1, "script": "Check the balance.", "said": "Check the balance.", "heard": "Check the balance!", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:41:08"}
 {"engine": "qwen", "attempt": 1, "script": "Comment the amount.", "said": "Comment the amount.", "heard": "Comment the amount.", "missed": [], "extra": [], "ok": true, "t": "2026-12-01 09:41:17"}
+{"engine": "qwen", "attempt": 1, "script": "You can paraglide through rings in GTA 6.", "said": "You can paraglide through rings in GTA 6.", "heard": "You can paraglide through rings in GTA VI.", "missed": [], "extra": [], "ok": true, "t": "2026-12-04 17:48:36"}
