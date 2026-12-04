@@ -1,0 +1,48 @@
+{
+ "name": "gta6-p16m",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:28:40",
+   "end": "0:29:30",
+   "topic": "g1 dirt bike trail"
+  },
+  {
+   "id": 2,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:30:40",
+   "end": "0:31:30",
+   "topic": "g1 dirt bike trail"
+  },
+  {
+   "id": 3,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:32:40",
+   "end": "0:33:30",
+   "topic": "g1 dirt bike trail"
+  },
+  {
+   "id": 4,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:34:40",
+   "end": "0:35:30",
+   "topic": "g1 dirt bike trail"
+  },
+  {
+   "id": 5,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:36:40",
+   "end": "0:37:30",
+   "topic": "g1 dirt bike trail"
+  },
+  {
+   "id": 6,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:38:20",
+   "end": "0:39:10",
+   "topic": "g1 dirt bike trail"
+  }
+ ]
+}

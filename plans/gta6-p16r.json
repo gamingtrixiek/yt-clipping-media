@@ -1,0 +1,118 @@
+{
+ "name": "gta6-p16r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:27:52",
+   "end": "0:28:42",
+   "topic": "P16 cand 21"
+  },
+  {
+   "id": 2,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:28:58",
+   "end": "0:29:48",
+   "topic": "P16 cand 22"
+  },
+  {
+   "id": 3,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:30:54",
+   "end": "0:31:44",
+   "topic": "P16 cand 23"
+  },
+  {
+   "id": 4,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:35:22",
+   "end": "0:36:12",
+   "topic": "P16 cand 26"
+  },
+  {
+   "id": 5,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:41:48",
+   "end": "0:42:38",
+   "topic": "P16 cand 30"
+  },
+  {
+   "id": 6,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:43:47",
+   "end": "0:44:37",
+   "topic": "P16 cand 31"
+  },
+  {
+   "id": 7,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:45:12",
+   "end": "0:46:02",
+   "topic": "P16 cand 32"
+  },
+  {
+   "id": 8,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:46:12",
+   "end": "0:47:02",
+   "topic": "P16 cand 33"
+  },
+  {
+   "id": 9,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:47:17",
+   "end": "0:48:07",
+   "topic": "P16 cand 34"
+  },
+  {
+   "id": 10,
+   "video_id": "OzwWNrEHFtM",
+   "start": "0:59:41",
+   "end": "1:00:31",
+   "topic": "P16 cand 43"
+  },
+  {
+   "id": 11,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:14:00",
+   "end": "1:14:50",
+   "topic": "P16 cand 55"
+  },
+  {
+   "id": 12,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:15:03",
+   "end": "1:15:53",
+   "topic": "P16 cand 56"
+  },
+  {
+   "id": 13,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:18:18",
+   "end": "1:19:08",
+   "topic": "P16 cand 59"
+  },
+  {
+   "id": 14,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:20:46",
+   "end": "1:21:36",
+   "topic": "P16 cand 61"
+  },
+  {
+   "id": 15,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:21:46",
+   "end": "1:22:36",
+   "topic": "P16 cand 62"
+  },
+  {
+   "id": 16,
+   "video_id": "OzwWNrEHFtM",
+   "start": "1:38:15",
+   "end": "1:39:05",
+   "topic": "P16 cand 75"
+  }
+ ]
+}
