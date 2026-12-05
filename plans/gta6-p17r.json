@@ -1,0 +1,118 @@
+{
+ "name": "gta6-p17r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "PQokdGk3Eu4",
+   "start": "0:19:34",
+   "end": "0:20:24",
+   "topic": "P17 cand 5"
+  },
+  {
+   "id": 2,
+   "video_id": "PQokdGk3Eu4",
+   "start": "1:10:26",
+   "end": "1:11:16",
+   "topic": "P17 cand 19"
+  },
+  {
+   "id": 3,
+   "video_id": "PQokdGk3Eu4",
+   "start": "1:19:02",
+   "end": "1:19:52",
+   "topic": "P17 cand 22"
+  },
+  {
+   "id": 4,
+   "video_id": "PQokdGk3Eu4",
+   "start": "1:21:29",
+   "end": "1:22:19",
+   "topic": "P17 cand 23"
+  },
+  {
+   "id": 5,
+   "video_id": "PQokdGk3Eu4",
+   "start": "1:36:14",
+   "end": "1:37:04",
+   "topic": "P17 cand 27"
+  },
+  {
+   "id": 6,
+   "video_id": "PQokdGk3Eu4",
+   "start": "1:45:56",
+   "end": "1:46:46",
+   "topic": "P17 cand 29"
+  },
+  {
+   "id": 7,
+   "video_id": "PQokdGk3Eu4",
+   "start": "2:14:55",
+   "end": "2:15:45",
+   "topic": "P17 cand 42"
+  },
+  {
+   "id": 8,
+   "video_id": "PQokdGk3Eu4",
+   "start": "2:16:46",
+   "end": "2:17:36",
+   "topic": "P17 cand 43"
+  },
+  {
+   "id": 9,
+   "video_id": "PQokdGk3Eu4",
+   "start": "2:34:36",
+   "end": "2:35:26",
+   "topic": "P17 cand 46"
+  },
+  {
+   "id": 10,
+   "video_id": "PQokdGk3Eu4",
+   "start": "2:51:45",
+   "end": "2:52:35",
+   "topic": "P17 cand 50"
+  },
+  {
+   "id": 11,
+   "video_id": "PQokdGk3Eu4",
+   "start": "2:59:13",
+   "end": "3:00:03",
+   "topic": "P17 cand 53"
+  },
+  {
+   "id": 12,
+   "video_id": "PQokdGk3Eu4",
+   "start": "3:39:58",
+   "end": "3:40:48",
+   "topic": "P17 cand 67"
+  },
+  {
+   "id": 13,
+   "video_id": "PQokdGk3Eu4",
+   "start": "4:02:06",
+   "end": "4:02:56",
+   "topic": "P17 cand 76"
+  },
+  {
+   "id": 14,
+   "video_id": "PQokdGk3Eu4",
+   "start": "4:14:15",
+   "end": "4:15:05",
+   "topic": "P17 cand 78"
+  },
+  {
+   "id": 15,
+   "video_id": "PQokdGk3Eu4",
+   "start": "4:28:47",
+   "end": "4:29:37",
+   "topic": "P17 cand 85"
+  },
+  {
+   "id": 16,
+   "video_id": "PQokdGk3Eu4",
+   "start": "5:43:58",
+   "end": "5:44:48",
+   "topic": "P17 cand 117"
+  }
+ ]
+}
