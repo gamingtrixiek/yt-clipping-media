@@ -1,0 +1,118 @@
+{
+ "name": "gta6-p18r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "1CEXSAPXvuc",
+   "start": "0:15:01",
+   "end": "0:15:51",
+   "topic": "P18 cand 6"
+  },
+  {
+   "id": 2,
+   "video_id": "1CEXSAPXvuc",
+   "start": "0:22:23",
+   "end": "0:23:13",
+   "topic": "P18 cand 10"
+  },
+  {
+   "id": 3,
+   "video_id": "1CEXSAPXvuc",
+   "start": "0:27:58",
+   "end": "0:28:48",
+   "topic": "P18 cand 13"
+  },
+  {
+   "id": 4,
+   "video_id": "1CEXSAPXvuc",
+   "start": "0:32:35",
+   "end": "0:33:25",
+   "topic": "P18 cand 16"
+  },
+  {
+   "id": 5,
+   "video_id": "1CEXSAPXvuc",
+   "start": "1:04:12",
+   "end": "1:05:02",
+   "topic": "P18 cand 34"
+  },
+  {
+   "id": 6,
+   "video_id": "1CEXSAPXvuc",
+   "start": "1:49:22",
+   "end": "1:50:12",
+   "topic": "P18 cand 68"
+  },
+  {
+   "id": 7,
+   "video_id": "1CEXSAPXvuc",
+   "start": "1:58:53",
+   "end": "1:59:43",
+   "topic": "P18 cand 72"
+  },
+  {
+   "id": 8,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:06:33",
+   "end": "2:07:23",
+   "topic": "P18 cand 76"
+  },
+  {
+   "id": 9,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:17:55",
+   "end": "2:18:45",
+   "topic": "P18 cand 82"
+  },
+  {
+   "id": 10,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:38:23",
+   "end": "2:39:13",
+   "topic": "P18 cand 87"
+  },
+  {
+   "id": 11,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:43:35",
+   "end": "2:44:25",
+   "topic": "P18 cand 88"
+  },
+  {
+   "id": 12,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:49:40",
+   "end": "2:50:30",
+   "topic": "P18 cand 90"
+  },
+  {
+   "id": 13,
+   "video_id": "1CEXSAPXvuc",
+   "start": "2:56:44",
+   "end": "2:57:34",
+   "topic": "P18 cand 93"
+  },
+  {
+   "id": 14,
+   "video_id": "1CEXSAPXvuc",
+   "start": "3:01:46",
+   "end": "3:02:36",
+   "topic": "P18 cand 96"
+  },
+  {
+   "id": 15,
+   "video_id": "1CEXSAPXvuc",
+   "start": "3:23:11",
+   "end": "3:24:01",
+   "topic": "P18 cand 105"
+  },
+  {
+   "id": 16,
+   "video_id": "1CEXSAPXvuc",
+   "start": "3:40:11",
+   "end": "3:41:01",
+   "topic": "P18 cand 113"
+  }
+ ]
+}
