@@ -14,7 +14,7 @@ YTDLP=(yt-dlp --js-runtimes node -f "bv*[height<=1080][fps<=60]+ba/b" --merge-ou
 
 if [ "${1:-}" = "--check" ]; then
   echo "Testing a 5-second download..."
-  "${YTDLP[@]}" --download-sections "*60-65" -o "$HOME/check.mp4" "https://www.youtube.com/watch?v=${2:-jNQXAC9IVRw}" < /dev/null
+  timeout -k 20 600 "${YTDLP[@]}" --download-sections "*60-65" -o "$HOME/check.mp4" "https://www.youtube.com/watch?v=${2:-jNQXAC9IVRw}" < /dev/null
   [ -s "$HOME/check.mp4" ] && echo "✅ Downloads work on this tablet." && rm -f "$HOME/check.mp4"
   gh auth status >/dev/null 2>&1 && echo "✅ GitHub login OK." || echo "❌ Run: gh auth login"
   exit 0
@@ -74,9 +74,9 @@ while read -r id st en VID; do
   f=$(printf "raw_%02d.mp4" "$id")
   echo "[$i/$N] clip $id"
   if [ ! -s "$f" ]; then
-    "${YTDLP[@]}" --download-sections "*$a-$b" -o "$f" "https://www.youtube.com/watch?v=$VID" < /dev/null \
+    timeout -k 20 600 "${YTDLP[@]}" --download-sections "*$a-$b" -o "$f" "https://www.youtube.com/watch?v=$VID" < /dev/null \
       || { echo "⚠️ clip $id failed, retrying once..."; rm -f "$f"*; sleep 3; \
-           "${YTDLP[@]}" --download-sections "*$a-$b" -o "$f" "https://www.youtube.com/watch?v=$VID" < /dev/null; } \
+           timeout -k 20 600 "${YTDLP[@]}" --download-sections "*$a-$b" -o "$f" "https://www.youtube.com/watch?v=$VID" < /dev/null; } \
       || { echo "⚠️ skipping clip $id"; rm -f "$f"*; }
   fi
 done < list.txt
