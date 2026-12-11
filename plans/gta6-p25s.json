@@ -10,60 +10,11 @@
    "topic": "P25 cand 5"
   },
   {
-   "id": 19,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:26:52",
-   "end": "0:27:42",
-   "topic": "P26 cand 19"
-  },
-  {
-   "id": 20,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:29:17",
-   "end": "0:30:07",
-   "topic": "P26 cand 21"
-  },
-  {
-   "id": 21,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:33:01",
-   "end": "0:33:51",
-   "topic": "P26 cand 24"
-  },
-  {
-   "id": 22,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:34:01",
-   "end": "0:34:51",
-   "topic": "P26 cand 25"
-  },
-  {
    "id": 23,
    "video_id": "mUFPddhYe5U",
    "start": "0:38:01",
    "end": "0:38:51",
    "topic": "P26 cand 28"
-  },
-  {
-   "id": 24,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:40:51",
-   "end": "0:41:41",
-   "topic": "P26 cand 30"
-  },
-  {
-   "id": 25,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:51:03",
-   "end": "0:51:53",
-   "topic": "P26 cand 38"
-  },
-  {
-   "id": 26,
-   "video_id": "mUFPddhYe5U",
-   "start": "0:56:52",
-   "end": "0:57:42",
-   "topic": "P26 cand 42"
   }
  ]
 }
