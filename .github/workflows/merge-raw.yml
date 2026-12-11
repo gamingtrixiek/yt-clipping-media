@@ -6,8 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       target_id: {description: "Release id to keep", required: true}
-      source_id: {description: "Release id to copy from and delete", required: true}
-      files: {description: "Space-separated file names to copy (replacing same-name files in target)", required: true}
+      source_id: {description: "Release id to copy from and delete (optional)", required: false, default: ""}
+      files: {description: "Space-separated file names to copy (replacing same-name files in target)", required: false, default: ""}
+      remove: {description: "Space-separated file names to delete from target", required: false, default: ""}
 
 permissions:
   contents: write
@@ -22,6 +23,10 @@ jobs:
       - name: Copy files
         run: |
           set -e
+          for f in ${{ inputs.remove }}; do
+            tid=$(gh api repos/$R/releases/${{ inputs.target_id }} --jq ".assets[]|select(.name==\"$f\")|.id")
+            if [ -n "$tid" ]; then gh api -X DELETE repos/$R/releases/assets/$tid; echo "removed $f"; fi
+          done
           for f in ${{ inputs.files }}; do
             sid=$(gh api repos/$R/releases/${{ inputs.source_id }} --jq ".assets[]|select(.name==\"$f\")|.id")
             gh api -H "Accept: application/octet-stream" repos/$R/releases/assets/$sid > "$f"
@@ -34,5 +39,5 @@ jobs:
       - name: Publish target, delete source
         run: |
           gh api -X PATCH repos/$R/releases/${{ inputs.target_id }} -F draft=false >/dev/null
-          gh api -X DELETE repos/$R/releases/${{ inputs.source_id }}
+          if [ -n "${{ inputs.source_id }}" ]; then gh api -X DELETE repos/$R/releases/${{ inputs.source_id }}; fi
           gh api repos/$R/releases/${{ inputs.target_id }} --jq '.tag_name, (.assets|length)'
