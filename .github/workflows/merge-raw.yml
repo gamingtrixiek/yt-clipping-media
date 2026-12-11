@@ -1,0 +1,38 @@
+name: Merge partial raw uploads
+
+# Repairs an interrupted tablet upload: copies chosen files from one draft release into another,
+# publishes the target, deletes the source draft.
+on:
+  workflow_dispatch:
+    inputs:
+      target_id: {description: "Release id to keep", required: true}
+      source_id: {description: "Release id to copy from and delete", required: true}
+      files: {description: "Space-separated file names to copy (replacing same-name files in target)", required: true}
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Copy files
+        run: |
+          set -e
+          for f in ${{ inputs.files }}; do
+            sid=$(gh api repos/$R/releases/${{ inputs.source_id }} --jq ".assets[]|select(.name==\"$f\")|.id")
+            gh api -H "Accept: application/octet-stream" repos/$R/releases/assets/$sid > "$f"
+            tid=$(gh api repos/$R/releases/${{ inputs.target_id }} --jq ".assets[]|select(.name==\"$f\")|.id")
+            if [ -n "$tid" ]; then gh api -X DELETE repos/$R/releases/assets/$tid; fi
+            curl -fsS -H "Authorization: token $GH_TOKEN" -H "Content-Type: video/mp4" --data-binary @"$f" \
+              "https://uploads.github.com/repos/$R/releases/${{ inputs.target_id }}/assets?name=$f" >/dev/null
+            echo "copied $f ($(stat -c%s "$f") bytes)"
+          done
+      - name: Publish target, delete source
+        run: |
+          gh api -X PATCH repos/$R/releases/${{ inputs.target_id }} -F draft=false >/dev/null
+          gh api -X DELETE repos/$R/releases/${{ inputs.source_id }}
+          gh api repos/$R/releases/${{ inputs.target_id }} --jq '.tag_name, (.assets|length)'
