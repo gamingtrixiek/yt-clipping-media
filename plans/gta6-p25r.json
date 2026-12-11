@@ -1,0 +1,188 @@
+{
+ "name": "gta6-p25r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:06:11",
+   "end": "0:07:01",
+   "topic": "P25 cand 5"
+  },
+  {
+   "id": 2,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:09:56",
+   "end": "0:10:46",
+   "topic": "P25 cand 8"
+  },
+  {
+   "id": 3,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:17:03",
+   "end": "0:17:53",
+   "topic": "P25 cand 14"
+  },
+  {
+   "id": 4,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:23:21",
+   "end": "0:24:11",
+   "topic": "P25 cand 18"
+  },
+  {
+   "id": 5,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:26:08",
+   "end": "0:26:58",
+   "topic": "P25 cand 20"
+  },
+  {
+   "id": 6,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:28:41",
+   "end": "0:29:31",
+   "topic": "P25 cand 22"
+  },
+  {
+   "id": 7,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:30:34",
+   "end": "0:31:24",
+   "topic": "P25 cand 23"
+  },
+  {
+   "id": 8,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:31:36",
+   "end": "0:32:26",
+   "topic": "P25 cand 24"
+  },
+  {
+   "id": 9,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:33:32",
+   "end": "0:34:22",
+   "topic": "P25 cand 25"
+  },
+  {
+   "id": 10,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:37:36",
+   "end": "0:38:26",
+   "topic": "P25 cand 28"
+  },
+  {
+   "id": 11,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:46:42",
+   "end": "0:47:32",
+   "topic": "P25 cand 35"
+  },
+  {
+   "id": 12,
+   "video_id": "a7JgSWXLvhw",
+   "start": "0:54:21",
+   "end": "0:55:11",
+   "topic": "P25 cand 42"
+  },
+  {
+   "id": 13,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:04:20",
+   "end": "0:05:10",
+   "topic": "P26 cand 2"
+  },
+  {
+   "id": 14,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:05:40",
+   "end": "0:06:30",
+   "topic": "P26 cand 3"
+  },
+  {
+   "id": 15,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:07:23",
+   "end": "0:08:13",
+   "topic": "P26 cand 4"
+  },
+  {
+   "id": 16,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:09:14",
+   "end": "0:10:04",
+   "topic": "P26 cand 5"
+  },
+  {
+   "id": 17,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:10:42",
+   "end": "0:11:32",
+   "topic": "P26 cand 6"
+  },
+  {
+   "id": 18,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:18:31",
+   "end": "0:19:21",
+   "topic": "P26 cand 12"
+  },
+  {
+   "id": 19,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:26:52",
+   "end": "0:27:42",
+   "topic": "P26 cand 19"
+  },
+  {
+   "id": 20,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:29:17",
+   "end": "0:30:07",
+   "topic": "P26 cand 21"
+  },
+  {
+   "id": 21,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:33:01",
+   "end": "0:33:51",
+   "topic": "P26 cand 24"
+  },
+  {
+   "id": 22,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:34:01",
+   "end": "0:34:51",
+   "topic": "P26 cand 25"
+  },
+  {
+   "id": 23,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:38:01",
+   "end": "0:38:51",
+   "topic": "P26 cand 28"
+  },
+  {
+   "id": 24,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:40:51",
+   "end": "0:41:41",
+   "topic": "P26 cand 30"
+  },
+  {
+   "id": 25,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:51:03",
+   "end": "0:51:53",
+   "topic": "P26 cand 38"
+  },
+  {
+   "id": 26,
+   "video_id": "mUFPddhYe5U",
+   "start": "0:56:52",
+   "end": "0:57:42",
+   "topic": "P26 cand 42"
+  }
+ ]
+}
