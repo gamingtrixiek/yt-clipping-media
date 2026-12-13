@@ -1,0 +1,62 @@
+{
+ "name": "gta6-p29r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:03:49",
+   "end": "0:04:39",
+   "topic": "P29 cand 2"
+  },
+  {
+   "id": 2,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:11:39",
+   "end": "0:12:29",
+   "topic": "P29 cand 7"
+  },
+  {
+   "id": 3,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:23:54",
+   "end": "0:24:44",
+   "topic": "P29 cand 17"
+  },
+  {
+   "id": 4,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:28:29",
+   "end": "0:29:19",
+   "topic": "P29 cand 20"
+  },
+  {
+   "id": 5,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:44:12",
+   "end": "0:45:02",
+   "topic": "P29 cand 32"
+  },
+  {
+   "id": 6,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:45:27",
+   "end": "0:46:17",
+   "topic": "P29 cand 33"
+  },
+  {
+   "id": 7,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:52:53",
+   "end": "0:53:43",
+   "topic": "P29 cand 39"
+  },
+  {
+   "id": 8,
+   "video_id": "SEYjI2DhXOE",
+   "start": "0:54:09",
+   "end": "0:54:59",
+   "topic": "P29 cand 40"
+  }
+ ]
+}

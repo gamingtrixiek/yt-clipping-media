@@ -1,0 +1,62 @@
+{
+ "name": "gta6-p30r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:03:34",
+   "end": "0:04:24",
+   "topic": "P30 cand 2"
+  },
+  {
+   "id": 2,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:12:41",
+   "end": "0:13:31",
+   "topic": "P30 cand 9"
+  },
+  {
+   "id": 3,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:23:09",
+   "end": "0:23:59",
+   "topic": "P30 cand 17"
+  },
+  {
+   "id": 4,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:29:13",
+   "end": "0:30:03",
+   "topic": "P30 cand 22"
+  },
+  {
+   "id": 5,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:35:43",
+   "end": "0:36:33",
+   "topic": "P30 cand 28"
+  },
+  {
+   "id": 6,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:38:14",
+   "end": "0:39:04",
+   "topic": "P30 cand 30"
+  },
+  {
+   "id": 7,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:51:16",
+   "end": "0:52:06",
+   "topic": "P30 cand 39"
+  },
+  {
+   "id": 8,
+   "video_id": "KpZce-eqeT4",
+   "start": "0:53:04",
+   "end": "0:53:54",
+   "topic": "P30 cand 40"
+  }
+ ]
+}

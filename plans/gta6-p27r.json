@@ -1,0 +1,41 @@
+{
+ "name": "gta6-p27r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "vDy5pcxEBBg",
+   "start": "0:05:11",
+   "end": "0:06:01",
+   "topic": "P27 cand 3"
+  },
+  {
+   "id": 2,
+   "video_id": "vDy5pcxEBBg",
+   "start": "0:07:36",
+   "end": "0:08:26",
+   "topic": "P27 cand 5"
+  },
+  {
+   "id": 3,
+   "video_id": "vDy5pcxEBBg",
+   "start": "0:47:42",
+   "end": "0:48:32",
+   "topic": "P27 cand 36"
+  },
+  {
+   "id": 4,
+   "video_id": "vDy5pcxEBBg",
+   "start": "0:50:59",
+   "end": "0:51:49",
+   "topic": "P27 cand 39"
+  },
+  {
+   "id": 5,
+   "video_id": "vDy5pcxEBBg",
+   "start": "0:35:24",
+   "end": "0:36:14",
+   "topic": "P27 cand 27"
+  }
+ ]
+}
