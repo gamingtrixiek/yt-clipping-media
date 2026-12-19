@@ -1,0 +1,62 @@
+{
+ "name": "gta6-p31r",
+ "mode": "review",
+ "clips": [
+  {
+   "id": 1,
+   "video_id": "1aqLBkDHmpk",
+   "start": "0:22:35",
+   "end": "0:23:05",
+   "topic": "A16"
+  },
+  {
+   "id": 2,
+   "video_id": "1aqLBkDHmpk",
+   "start": "0:24:12",
+   "end": "0:24:42",
+   "topic": "A17"
+  },
+  {
+   "id": 3,
+   "video_id": "1aqLBkDHmpk",
+   "start": "0:08:16",
+   "end": "0:08:46",
+   "topic": "A5"
+  },
+  {
+   "id": 4,
+   "video_id": "1aqLBkDHmpk",
+   "start": "0:14:12",
+   "end": "0:14:42",
+   "topic": "A10"
+  },
+  {
+   "id": 5,
+   "video_id": "0Pi_G8Sn1HE",
+   "start": "0:31:19",
+   "end": "0:31:49",
+   "topic": "B22"
+  },
+  {
+   "id": 6,
+   "video_id": "0Pi_G8Sn1HE",
+   "start": "0:41:28",
+   "end": "0:41:58",
+   "topic": "B30"
+  },
+  {
+   "id": 7,
+   "video_id": "0Pi_G8Sn1HE",
+   "start": "0:19:21",
+   "end": "0:19:51",
+   "topic": "B13"
+  },
+  {
+   "id": 8,
+   "video_id": "0Pi_G8Sn1HE",
+   "start": "0:44:20",
+   "end": "0:44:50",
+   "topic": "B32"
+  }
+ ]
+}
