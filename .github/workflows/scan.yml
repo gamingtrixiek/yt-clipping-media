@@ -6,6 +6,9 @@ on:
       source_tag:
         description: "Release holding scan.mp4 (low-res copy of the stream)"
         required: true
+      source_url:
+        description: "Optional: direct MP4 link (vidIQ import) used instead of scan.mp4 from the release"
+        default: ""
       top:
         description: "How many candidates"
         default: "120"
@@ -27,8 +30,16 @@ jobs:
           curl -fsSL -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
           mkdir -p "$HOME/ffmpeg" && tar -xf ff.tar.xz -C "$HOME/ffmpeg" --strip-components=1
           echo "$HOME/ffmpeg/bin" >> "$GITHUB_PATH"
-      - name: Download low-res copy
-        run: curl -fsSL -o scan.mp4 "https://github.com/${{ github.repository }}/releases/download/${{ inputs.source_tag }}/scan.mp4" && ls -la scan.mp4
+      - name: Get low-res copy
+        env:
+          SRC_URL: ${{ inputs.source_url }}
+        run: |
+          if [ -n "$SRC_URL" ]; then
+            ffmpeg -y -loglevel error -i "$SRC_URL" -vf "scale=-2:160" -r 30 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 48k scan.mp4
+          else
+            curl -fsSL -o scan.mp4 "https://github.com/${{ github.repository }}/releases/download/${{ inputs.source_tag }}/scan.mp4"
+          fi
+          ls -la scan.mp4
       - name: Find candidates
         run: python3 scripts/scan_vod.py scan.mp4 "${{ inputs.top }}" "${{ inputs.gap }}"
       - name: Flag nudity across the whole stream (for the Studio cut list and to keep it out of Shorts)
